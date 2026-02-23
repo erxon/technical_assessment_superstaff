@@ -7,8 +7,6 @@ def sales_transactions_aggregator(sales_transactions):
         product = transaction["product"]
         quantity = transaction["quantity"]
 
-        print(product, quantity)
-
         if product in aggregated_sales:
             aggregated_sales[product] = aggregated_sales[product] + quantity
         else:
